@@ -424,3 +424,47 @@
 // Live Translate Home Card
 "home.translate.title" = "Live Translate";
 "home.translate.subtitle" = "18 Languages";
+
+// Pomodoro
+"home.pomodoro.title" = "Pomodoro";
+"home.pomodoro.subtitle" = "Focus timer with voice cues on your glasses";
+
+"pomodoro.title" = "Pomodoro";
+"pomodoro.phase.idle" = "Ready";
+"pomodoro.phase.work" = "Focus";
+"pomodoro.phase.shortBreak" = "Short Break";
+"pomodoro.phase.longBreak" = "Long Break";
+
+"pomodoro.action.start" = "Start";
+"pomodoro.action.pause" = "Pause";
+"pomodoro.action.resume" = "Resume";
+"pomodoro.action.skip" = "Skip";
+"pomodoro.action.reset" = "Reset";
+
+"pomodoro.next.work" = "Next: Focus";
+"pomodoro.next.short" = "Next: Short break";
+"pomodoro.next.long" = "Next: Long break";
+
+"pomodoro.settings.title" = "Pomodoro Settings";
+"pomodoro.settings.workDuration" = "Focus duration (min)";
+"pomodoro.settings.shortBreakDuration" = "Short break (min)";
+"pomodoro.settings.longBreakDuration" = "Long break (min)";
+"pomodoro.settings.cyclesBeforeLongBreak" = "Focus cycles before long break";
+
+"pomodoro.history.title" = "History";
+"pomodoro.history.empty" = "No completed sessions yet";
+"pomodoro.today.count" = "Today: %d";
+
+"pomodoro.announce.workStarted" = "Focus time. %d minutes.";
+"pomodoro.announce.shortBreakStarted" = "Short break. %d minutes. Stretch a little.";
+"pomodoro.announce.longBreakStarted" = "Long break. %d minutes. Well done.";
+"pomodoro.announce.oneMinute" = "One minute left.";
+"pomodoro.announce.complete" = "Time's up.";
+
+"pomodoro.notification.workDone.title" = "Focus complete";
+"pomodoro.notification.workDone.body" = "Time for a break.";
+"pomodoro.notification.breakDone.title" = "Break over";
+"pomodoro.notification.breakDone.body" = "Back to focus.";
+
+"pomodoro.dialog.started" = "Pomodoro started";
+"pomodoro.dialog.stopped" = "Pomodoro stopped";

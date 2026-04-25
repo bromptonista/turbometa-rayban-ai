@@ -424,3 +424,47 @@
 // Live Translate Home Card
 "home.translate.title" = "实时翻译";
 "home.translate.subtitle" = "18种语言互译";
+
+// 番茄钟 Pomodoro
+"home.pomodoro.title" = "番茄钟";
+"home.pomodoro.subtitle" = "专注计时器，眼镜语音提示";
+
+"pomodoro.title" = "番茄钟";
+"pomodoro.phase.idle" = "待开始";
+"pomodoro.phase.work" = "专注";
+"pomodoro.phase.shortBreak" = "短休息";
+"pomodoro.phase.longBreak" = "长休息";
+
+"pomodoro.action.start" = "开始";
+"pomodoro.action.pause" = "暂停";
+"pomodoro.action.resume" = "继续";
+"pomodoro.action.skip" = "跳过";
+"pomodoro.action.reset" = "重置";
+
+"pomodoro.next.work" = "下一段：专注";
+"pomodoro.next.short" = "下一段：短休息";
+"pomodoro.next.long" = "下一段：长休息";
+
+"pomodoro.settings.title" = "番茄钟设置";
+"pomodoro.settings.workDuration" = "专注时长（分钟）";
+"pomodoro.settings.shortBreakDuration" = "短休息（分钟）";
+"pomodoro.settings.longBreakDuration" = "长休息（分钟）";
+"pomodoro.settings.cyclesBeforeLongBreak" = "长休息前的专注次数";
+
+"pomodoro.history.title" = "历史记录";
+"pomodoro.history.empty" = "暂无完成的番茄钟";
+"pomodoro.today.count" = "今日：%d";
+
+"pomodoro.announce.workStarted" = "开始专注，%d 分钟。";
+"pomodoro.announce.shortBreakStarted" = "短休息，%d 分钟，放松一下。";
+"pomodoro.announce.longBreakStarted" = "长休息，%d 分钟，做得很好。";
+"pomodoro.announce.oneMinute" = "还剩一分钟。";
+"pomodoro.announce.complete" = "时间到。";
+
+"pomodoro.notification.workDone.title" = "专注完成";
+"pomodoro.notification.workDone.body" = "该休息了。";
+"pomodoro.notification.breakDone.title" = "休息结束";
+"pomodoro.notification.breakDone.body" = "回到专注。";
+
+"pomodoro.dialog.started" = "番茄钟已开始";
+"pomodoro.dialog.stopped" = "番茄钟已停止";

@@ -231,6 +231,32 @@ struct TurboMetaShortcuts: AppShortcutsProvider {
             shortTitle: "停止实时对话",
             systemImageName: "stop.circle.fill"
         )
+
+        // 番茄钟 - 开始
+        AppShortcut(
+            intent: StartPomodoroIntent(),
+            phrases: [
+                "\(.applicationName) start Pomodoro",
+                "Start Pomodoro with \(.applicationName)",
+                "用 \(.applicationName) 开始番茄钟",
+                "\(.applicationName) 开始番茄钟"
+            ],
+            shortTitle: "Start Pomodoro",
+            systemImageName: "timer"
+        )
+
+        // 番茄钟 - 停止
+        AppShortcut(
+            intent: StopPomodoroIntent(),
+            phrases: [
+                "\(.applicationName) stop Pomodoro",
+                "Stop Pomodoro with \(.applicationName)",
+                "用 \(.applicationName) 停止番茄钟",
+                "\(.applicationName) 停止番茄钟"
+            ],
+            shortTitle: "Stop Pomodoro",
+            systemImageName: "stop.circle"
+        )
     }
 }
 

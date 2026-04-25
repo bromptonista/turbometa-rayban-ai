@@ -18,6 +18,7 @@ struct TurboMetaHomeView: View {
     @State private var showLeanEat = false
     @State private var showQuickVision = false
     @State private var showLiveTranslate = false
+    @State private var showPomodoro = false
 
     var body: some View {
         NavigationView {
@@ -91,6 +92,16 @@ struct TurboMetaHomeView: View {
                                 }
                             }
 
+                            // Row 2.5 - Pomodoro
+                            FeatureCardWide(
+                                title: "home.pomodoro.title".localized,
+                                subtitle: "home.pomodoro.subtitle".localized,
+                                icon: "timer",
+                                gradient: [Color.red, Color.orange]
+                            ) {
+                                showPomodoro = true
+                            }
+
                             // Row 3 - RTMP Streaming (Experimental)
                             FeatureCardWide(
                                 title: "home.rtmp.title".localized,
@@ -135,6 +146,9 @@ struct TurboMetaHomeView: View {
             }
             .fullScreenCover(isPresented: $showLiveTranslate) {
                 LiveTranslateView(streamViewModel: streamViewModel)
+            }
+            .fullScreenCover(isPresented: $showPomodoro) {
+                PomodoroTimerView()
             }
         }
         .onAppear {
